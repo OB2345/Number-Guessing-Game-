@@ -1,6 +1,6 @@
 # 🎯 Number Guessing Game (Python CLI)
 
-A feature-rich command-line interface (CLI) game built with Python. The game generates a random number between 1 and 100 and prompts the player to guess it, providing dynamic "Too high" and "Too low" hints while enforcing attempt limits and user input validation.
+A command-line interface (CLI) game built with Python. The game generates a random number between 1 and 100 and prompts the player to guess it, providing dynamic "Too high" and "Too low" hints while enforcing attempt limits and user input validation.
 
 ---
 
